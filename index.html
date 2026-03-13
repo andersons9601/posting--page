@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postagem de Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="form-section">
+            <h1>Criar nova postagem</h1>
+            <form id="post-form">
+                <div class="input-group">
+                    <label for="post-title">Título do Post</label>
+                    <input type="text" id="post-title" required placeholder="Digite um título impactante...">
+                </div>
+                
+                <div class="input-group">
+                    <label for="post-body">Conteúdo</label>
+                    <textarea id="post-body" rows="4" required placeholder="No que você está pensando?"></textarea>
+                </div>
+                
+                <button type="submit" id="submit-btn">Publicar</button>
+            </form>
+        </section>
+
+        <section class="feed-section">
+            <h2>Seu Feed</h2>
+            <article id="render-area" class="post-card hidden">
+                <h3 id="render-title"></h3>
+                <p id="render-content"></p>
+            </article>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
